@@ -13,4 +13,7 @@ Speaking of MOSFETs no particular solutions have been applied, since the compute
 Power supplies for tools and motors have been kept separate. This should allow to operate the motors at higher voltages in order to achieve higher efficiency. At the same time tools designed for lower voltages are widely available and much cheaper, optimizing both initial and operative costs of the build. If just one supply is to be used you should short circuit the two inputs. 5V for microcontroller and USB are obtained via an high efficiency switching DC-DC converter or a LDO (with 7805 compatible pinout), depending which one of the two the user intend to solder.
 
 ## Computer interface
-Within the board is included a FT232 with all necessary passive components to allow a simple connection with the computer. The USB footprint is a Tybe B, but four additional pins are added to extend compability to other type of ports thanks to several pinouts board available online.
+Within the board is included a FT232 with all necessary passive components to allow a simple connection with the computer. The USB footprint is a Tybe B, but four additional pins are added to extend compability to other type of ports thanks to several pinout boards available online.
+
+## SD card
+SD card support is included in the board. A level shifter is required since SD cards are not 5V tolerant.There is the footprint of both normal size SD and micro SD, so the user can solder the one that best fits his needs.
