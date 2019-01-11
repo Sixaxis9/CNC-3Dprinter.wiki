@@ -22,4 +22,7 @@ Within the board is included a FT232 with all necessary passive components to al
 SD card support is included in the board. A level shifter is required since SD cards are not 5V tolerant. There is the footprint of both normal size SD and micro SD, so the user can solder the one that best fits his needs.
 
 ## Stepper driving options
-
+There are 7 configuration pins for each stepper driving IC. On the board you can find each choice pointed out on the silkscreen. The first two points are available both on the top and the bottom of the board, and can be short-circuited on 5V or GND depending on your choices. They are through hole, so you can add some pin-header to easily access them. The other three points are only on the bottom side of the board, and are meant to be used less often than the one before. They have to be soldered short-circuited.
+* T0-T1 stands scales the current by 100% (T0=0,T1=0), 75% (T0=1,T1=0), 50% (T0=0,T1=1), or 25% (T0=1,T1=1), affecting the torque of the motor.
+* M0-M1 are used for microstepping: full step (M0=0,M1=0), half step (M0=0,M1=1), 1/4 step (M0=1,M1=1), 1/8 step (M0=Z,M1=0), 1/16 step (M0=1,M1=Z).
+*
